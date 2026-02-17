@@ -1,0 +1,10 @@
+[INFO] Server started successfully
+[INFO] User logged in
+[INFO] Database connection established
+[WARNING] High memory usage detected
+[INFO] User requested data
+[ERROR] Failed to fetch records
+[INFO] Request processed
+[CRITICAL] System crash detected
+[INFO] Server restarted
+[INFO] User logged out
